@@ -24,7 +24,8 @@ public class JavaPractice {
         int[] numbers = {12, 18, 25, 30, 35};
 
         // Print name and NIM in required format
-        System.out.println("Name: " + name + ". NIM: " + nim);
+        System.out.println("Name: " + name);
+        System.out.println("NIM: " + nim)
 
         // Calculate and print sum
         int sum = calculateSum(numbers);
@@ -35,3 +36,4 @@ public class JavaPractice {
         System.out.println("Average: " + average);
     }
 }
+
